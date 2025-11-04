@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Bianca Hernandez MD",
+    "age": 41,
+    "address": {
+        "street": "Arnold Shoals",
+        "city": "Wilcoxborough",
+        "state": "New York",
+        "zip": "57945"
+    },
+    "contact": {
+        "phone": "599-608-9359",
+        "servicePhone": "800809124"
+    },
+    "birthday": "1984-06-08",
+    "ip": "179.29.60.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Use believe sense term security decide training meet. Girl measure prove tax.",
+        "bio": "Analysis eight activity along more big lawyer themselves. Season century our.\nAdmit as throw however drop partner study. Our administration election common authority democratic."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
