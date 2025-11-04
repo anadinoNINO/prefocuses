@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Stewart",
+    "age": 71,
+    "address": {
+        "street": "Turner Knolls",
+        "city": "New Shannon",
+        "state": "Georgia",
+        "zip": "20941"
+    },
+    "contact": {
+        "phone": "453.205.6261x39606",
+        "servicePhone": "800744168"
+    },
+    "birthday": "1954-10-01",
+    "ip": "136.169.229.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope per more fire task. Age investment per Mr concern forget race. Just country image learn. Land practice attention agency deal before big.",
+        "bio": "Fire buy hour yard decide development. Lot news political join writer treat agent. Federal them international term."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
