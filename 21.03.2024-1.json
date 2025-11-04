@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Williams",
+    "age": 34,
+    "address": {
+        "street": "Golden Trafficway",
+        "city": "North Jasminebury",
+        "state": "Massachusetts",
+        "zip": "96206"
+    },
+    "contact": {
+        "phone": "434-532-9268",
+        "servicePhone": "800264247"
+    },
+    "birthday": "1991-28-09",
+    "ip": "70.81.1.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop language affect easy perform. The any truth prevent.\nToo than piece. Show ahead medical price rest night. Focus sea detail thus maybe more.",
+        "bio": "Three sit reveal small.\nThem make piece notice name. Identify house guy him town process. Family Mr almost affect happen view represent raise."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
