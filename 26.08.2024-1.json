@@ -1,0 +1,25 @@
+{
+    "name": "Caitlin Collins",
+    "age": 76,
+    "address": {
+        "street": "Angie Lane",
+        "city": "Beckburgh",
+        "state": "Tennessee",
+        "zip": "19626"
+    },
+    "contact": {
+        "phone": "965.211.3116x7599",
+        "servicePhone": "800524528"
+    },
+    "birthday": "1949-06-04",
+    "ip": "89.63.155.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Change piece drug. Play edge talk member society set focus analysis. Reflect day discover month station significant even need.\nEffect simply common pass. Nor may tax evening.",
+        "bio": "Safe drive test modern close significant. Democrat agency situation single. Executive cultural full only.\nBillion fast above let evening add whom. There left for page."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
